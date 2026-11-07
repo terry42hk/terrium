@@ -1,6 +1,6 @@
 # 03. Why a Markdown Vault
 
-Beginner path, third note, after [how to learn AI](02-learning-ai.md). It closes that path. The fleet notes start at [the picture of the desks](10-architecture.md) when one chat is no longer the whole setup.
+Beginner path, third note, after [how to learn AI](02-learning-ai.md). Next is [Grok Bot beginner pains](04-grok-bot-beginner-pains.md). The fleet notes start at [the picture of the desks](10-architecture.md) when one chat is no longer the whole setup.
 
 A page for the week a chat forgets a decision you already made.
 
@@ -194,6 +194,7 @@ That is the impact. Clip what should last, and give it a home. After that, the m
 
 ## Related
 
+- [Grok Bot Beginner Pains](04-grok-bot-beginner-pains.md)
 - [How to Learn AI](02-learning-ai.md)
 - [How to Talk to AI](01-talking-to-ai.md)
 - [Mac-first vault](14-mac-first-obsidian-iparag.md)

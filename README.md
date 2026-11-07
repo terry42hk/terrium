@@ -19,11 +19,12 @@ By [Terry Chan](https://github.com/terry42hk)
 
 ### New to asking an agent
 
-Three short notes, read in order. They assume an agent is open and you have something you want done. The course and the fleet come after. The number in the filename is the place in the path.
+Four short notes, read in order. They assume an agent is open and you have something you want done. The course and the fleet come after. The number in the filename is the place in the path.
 
 - **01.** [How to talk to AI](workflows/01-talking-to-ai.md) -- what you want, what finished looks like, what to leave alone, and how you know it worked
 - **02.** [How to learn AI](workflows/02-learning-ai.md) -- a real pain first, then the page for the wall you hit, then a markdown vault
 - **03.** [Why a Markdown vault](workflows/03-why-a-markdown-vault.md) -- chat is short-term memory; the folder lasts, searches, and travels to the next model
+- **04.** [Grok Bot beginner pains](workflows/04-grok-bot-beginner-pains.md) -- six pain groups after you open more windows: chat-only work, fake teams, cross-window tax, no source of truth, handoff extremes, specialists too early
 
 ### Claude Code, the core
 
@@ -75,7 +76,7 @@ Plus 7 [extended discussions](claude-code-concepts/extended/) that go deeper on 
 
 ### [Workflows](workflows/) -- beginner path, fleet, and Claude Code practice
 
-The filename is the level. **01–03** are the beginner path: [how to talk to an agent](workflows/01-talking-to-ai.md), [how to learn by shipping](workflows/02-learning-ai.md), and [why a Markdown vault is the memory](workflows/03-why-a-markdown-vault.md).
+The filename is the level. **01–04** are the beginner path: [how to talk to an agent](workflows/01-talking-to-ai.md), [how to learn by shipping](workflows/02-learning-ai.md), [why a Markdown vault is the memory](workflows/03-why-a-markdown-vault.md), and [Grok Bot beginner pains](workflows/04-grok-bot-beginner-pains.md).
 
 **30–38** are nine notes from Claude Code daily practice: CLAUDE.md rules, hooks, context hygiene, context window survival, cross-file sync, file-driven work, subagent orchestration, verification, and mobile via Telegram.
 
@@ -93,6 +94,7 @@ Tools and extensions that complement Claude Code workflows -- content extraction
 
 ## Changelog
 
+- **2026/11/08** -- Added [Grok Bot beginner pains](workflows/04-grok-bot-beginner-pains.md). Beginner path is now **01–04**. Six pain groups from a Grok Bot starting point; most pains are chat-only-era, not Grok-exclusive. Gaps at 05–09 stay empty on purpose.
 - **2026/11/05** -- Numbered the notes under `workflows/`. The first digit is the level. **01–03** are the beginner path: talk, learn, and why a Markdown vault. **10–15** are the fleet, from the picture through Soft CoS, the board, the vault skeleton, and credits. **20** is the optional comparison. **30–38** are Claude Code practice. Gaps in the numbers are empty on purpose, so the next level does not look like a missing note. The index stays [workflows/README.md](workflows/README.md).
 - **2026/11/05** -- Added [Why a Markdown vault](workflows/03-why-a-markdown-vault.md). Chat is the short-term memory. A folder of Markdown files is the memory that lasts, that you can search, and that the next model can read. The cost is the habit of clipping a note and giving it a home. The page includes when the chat is still enough, and how a vault goes stale, noisy, or private on a public remote.
 - **2026/11/05** -- Rewrote the two beginner pages in everyday language. [How to talk to AI](workflows/01-talking-to-ai.md) asks for what you want, what finished looks like, what not to touch, and how you know it worked, and shows the before and after as chat. Those four questions are a lightweight harness: constraints and checkpoints, so the same job lands in the same shape. [How to learn AI](workflows/02-learning-ai.md) matches that voice. The course and the fleet pages stay as they were.
@@ -108,7 +110,7 @@ Tools and extensions that complement Claude Code workflows -- content extraction
 
 Four readers, one repo:
 
-- **Newcomers** with an agent open and a job in mind. Start with notes [01](workflows/01-talking-to-ai.md), [02](workflows/02-learning-ai.md), and [03](workflows/03-why-a-markdown-vault.md).
+- **Newcomers** with an agent open and a job in mind. Start with notes [01](workflows/01-talking-to-ai.md), [02](workflows/02-learning-ai.md), [03](workflows/03-why-a-markdown-vault.md), and [04](workflows/04-grok-bot-beginner-pains.md).
 - **Claude Code users** learning the tool, or sharpening the mental models behind it. Start with the course.
 - **Friends running a fleet** -- Grok Bot or any set of one-job desks -- who want the routing rules and the board in public, without a tour of a private vault.
 - **People writing public content** about these workflows. The pages are written to be linked, quoted, and adapted.
