@@ -11,6 +11,7 @@ Honest takes match the style of [Curated Skills](../skills/curated.md) and [Tool
 ## Contents
 
 - [In this repo](#in-this-repo)
+- [Talking to an agent](#talking-to-an-agent)
 - [Claude Code](#claude-code)
 - [Practice already cited here](#practice-already-cited-here)
 - [PARA and the vault skeleton](#para-and-the-vault-skeleton)
@@ -38,6 +39,16 @@ Start with notes 01–03 if you are about to ask an agent for work. Start with 1
 | [Glossary](../claude-code-concepts/glossary.md) | Short definitions for the course. |
 | [Friend starter](../tools/friend-starter.md) | How a starter should present. The pack itself is not in this repo. |
 | [20. Super-agent vs Soft CoS](20-super-agent-vs-soft-cos.md) | DeepSeek's Super-agent essay set next to this fleet. |
+
+---
+
+## Talking to an agent
+
+Sources behind the four questions on [How to talk to AI](01-talking-to-ai.md).
+
+| Source | Why it is listed |
+|:---|:---|
+| [Crash Course Linguistics #6: Pragmatics](https://www.youtube.com/watch?v=MPwpk-YgvjQ) | A short video on why requests hide in implicature, and why you say the four things out loud. |
 
 ---
 

@@ -53,6 +53,8 @@ Put them in the message and the next time has the same edges and the same check.
 
 The version where a rule runs even when the model forgets it lives in the course, under [Harness vs Model](../claude-code-concepts/01-harness-vs-model.md). This page is the harness you can write in chat today.
 
+There is a reason you have to say these things plainly. Between people, many requests hide in implicature: "Brr, it's chilly in here" often means close the window, and "It's raining" can answer a picnic invite without a yes or no. Linguists call the shared assumptions behind that kind of talk the Cooperative Principle (Paul Grice). An agent often reads only the words, or guesses the hidden part wrong. The four things on this page are the hidden part said out loud. [Crash Course Linguistics #6: Pragmatics](https://www.youtube.com/watch?v=MPwpk-YgvjQ) is a short video on the same idea.
+
 ---
 
 ## The message
