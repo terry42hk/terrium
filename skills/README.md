@@ -12,6 +12,8 @@ cp -r path/to/skill ~/.claude/skills/
 ln -s path/to/skill ~/.claude/skills/skill-name
 ```
 
+For a pack such as [thinking](thinking/), copy each skill folder inside it. See the pack's own README.
+
 Each skill folder needs at minimum a `SKILL.md` file with YAML frontmatter (`name`, `description`) and markdown instructions.
 
 ## Authored
@@ -21,6 +23,7 @@ Skills I wrote and use daily.
 | Skill | What it does |
 |-------|-------------|
 | [translation](translation/) | EN↔Chinese translation with HK Traditional Chinese conventions, domain awareness, and cultural adaptation |
+| [thinking](thinking/) | Nine skills in four stages: get clear, decide, do it, learn back. A pack, so install each folder inside it, not the `thinking` folder itself. Some are adapted from other people's work; see its [credits](thinking/README.md#credits) |
 
 ## Curated
 
