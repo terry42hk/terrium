@@ -73,7 +73,7 @@ Each lesson is either written where the user can read it, pending with its evide
 
 ## Credit
 
-Small scored lessons ("instincts") that can grow into skills come from the `continuous-learning-v2` skill in [Everything Claude Code](https://github.com/affaan-m/everything-claude-code), which is MIT licensed and credits the Homunculus project for the idea. This version drops the hooks and the observer, and adds the approval steps.
+Small scored lessons ("instincts") that can grow into skills come from the `continuous-learning-v2` skill in [Everything Claude Code](https://github.com/affaan-m/ECC), which is MIT licensed and credits the Homunculus project for the idea. This version drops the hooks and the observer, and adds the approval steps.
 
 > Copyright (c) 2026 Affaan Mustafa
 >

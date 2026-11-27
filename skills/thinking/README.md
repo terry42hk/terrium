@@ -66,7 +66,7 @@ The four-stage map (Get clear, Decide, Do it, Learn back) and the stage question
 |-------|----------------------|
 | reframe, sharpen | [pstack](https://github.com/backnotprop/pstack), a public set of agent skills (a mirror of [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)). These two share their name and their job with the pstack skills. MIT, Copyright (c) 2026 Lauren Tan |
 | brainstorming | The `brainstorming` skill in [Superpowers](https://github.com/obra/superpowers). MIT, Copyright (c) 2025 Jesse Vincent. The 5 Whys step is from Toyota |
-| continuous-learning | The `continuous-learning-v2` skill in [Everything Claude Code](https://github.com/affaan-m/everything-claude-code), which credits the Homunculus project. MIT, Copyright (c) 2026 Affaan Mustafa |
+| continuous-learning | The `continuous-learning-v2` skill in [Everything Claude Code](https://github.com/affaan-m/ECC), which credits the Homunculus project. MIT, Copyright (c) 2026 Affaan Mustafa |
 | premortem | Gary Klein, ["Performing a Project Premortem"](https://hbr.org/2007/09/performing-a-project-premortem), Harvard Business Review, 2007 |
 | council | Question sets from the published work of Charlie Munger, Peter Drucker, Clayton Christensen, and Daniel Kahneman, and from *Guiguzi* and *The Art of War* |
 | lookback | The after-action review used by the US Army |
