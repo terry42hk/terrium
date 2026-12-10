@@ -16,16 +16,16 @@ A thoughtfully designed set of learning and writing skills. The "ljg" prefix sta
 | **ljg-roundtable** | Structured debate — a moderator invites representative figures for multi-perspective discussion | Fun and surprisingly insightful. Best used when you're stuck between options and want to stress-test your thinking. |
 | **ljg-word** | Deep English word mastery — deconstructs semantics and builds intuition | Great for bilingual learners who want to go beyond dictionary definitions. |
 
-### [Anthropic Education Content Collection](https://docs.anthropic.com/en/docs/claude-code/skills)
+### [obra/superpowers](https://github.com/obra/superpowers)
 
-Workflow patterns from Anthropic's documentation and community. Not a single repo — these emerged from best practices.
+Workflow-method skills by Jesse Vincent ([obra/superpowers](https://github.com/obra/superpowers)), MIT.
 
 | Skill | What it does | My take |
 |-------|-------------|---------|
-| **systematic-debugging** | Structured debugging: reproduce → isolate → diagnose → fix. Forces you to understand before patching. | Prevents the "try random things until it works" anti-pattern. Worth installing just for the discipline it enforces. |
-| **verification-before-completion** | Requires running verification commands and confirming output before claiming work is done. | "Evidence before assertions." Simple rule, massive impact. Catches the cases where Claude says "done!" but the test actually fails. |
-| **writing-plans** | Converts specs/requirements into detailed implementation plans before touching code. | Best used for multi-file changes. The plan becomes a contract you can review before Claude starts editing. |
-| **test-driven-development** | Write tests first, watch them fail, then implement. Classic TDD enforced as a workflow. | Works well for features with clear expected behavior. Less useful for exploratory/prototyping work. |
+| **[systematic-debugging](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging)** | Structured debugging: reproduce → isolate → diagnose → fix. Forces you to understand before patching. | Prevents the "try random things until it works" anti-pattern. Worth installing just for the discipline it enforces. |
+| **[verification-before-completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion)** | Requires running verification commands and confirming output before claiming work is done. | "Evidence before assertions." (from [verification-before-completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion) by Jesse Vincent, obra/superpowers) Simple rule, massive impact. Catches the cases where Claude says "done!" but the test actually fails. |
+| **[writing-plans](https://github.com/obra/superpowers/tree/main/skills/writing-plans)** | Converts specs/requirements into detailed implementation plans before touching code. | Best used for multi-file changes. The plan becomes a contract you can review before Claude starts editing. |
+| **[test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development)** | Write tests first, watch them fail, then implement. Classic TDD enforced as a workflow. | Works well for features with clear expected behavior. Less useful for exploratory/prototyping work. |
 
 ### [Humanizer-zh](https://github.com/nicekate/Humanizer-zh-main)
 
