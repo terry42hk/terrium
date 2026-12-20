@@ -14,20 +14,33 @@
 - 預設是 dry run（只試不發）。真正發送需要 `--send`，**並且**要有載有 webhook URL 和 token 的 env 檔。
 - 通知只有四個欄位：`job`、`status`、`time`、`machine`。不含摘要、路徑或名字。
 
+## 安裝
+
+你只需要貼一段文字，等 agent 問你時再俾 webhook URL 同 token。
+
+```text
+Install Event Messager from https://github.com/terry42hk/terrium/tree/master/tools/event-messager
+
+Download only the tools/event-messager folder into ~/.local/share/event-messager. Do not put it in iCloud or Dropbox. Make bin/ring, bin/dispatch and bin/overdue executable if they are not.
+
+Create ~/.local/state/event-messager, copy example.env there as .env, and chmod 600 that file. Do not invent a webhook URL or token.
+
+Run: sh ~/.local/share/event-messager/tests/dry-run.sh
+
+Then ask me for my webhook URL and token. When I give them, write them into ~/.local/state/event-messager/.env, run python3 ~/.local/share/event-messager/notify.py config-check, and tell me only yes or no. Do not print the secrets. Do not send anything for real.
+```
+
+這段保留英文，方便直接貼上。意思是：只下載 `tools/event-messager`，放到 `~/.local/share/event-messager`，不要放進 iCloud 或 Dropbox；建好資料目錄和 `.env`；跑不連網測試；然後才問你要 webhook URL 和 token，寫入後只回報檢查結果是 yes 或 no，不要印出密鑰，也不要真正發送。任何能執行 shell 指令的 agent 都可以，例如 Claude Code、Codex 或 Antigravity。它不是 npm 套件，沒有 `npx` 安裝方式。
+
+### 或者自己安裝
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse https://github.com/terry42hk/terrium.git && cd terrium && git sparse-checkout set tools/event-messager && mkdir -p ~/.local/share ~/.local/state/event-messager && rm -rf ~/.local/share/event-messager && cp -R tools/event-messager ~/.local/share/event-messager && cp ~/.local/share/event-messager/example.env ~/.local/state/event-messager/.env && chmod 600 ~/.local/state/event-messager/.env && chmod +x ~/.local/share/event-messager/bin/ring ~/.local/share/event-messager/bin/dispatch ~/.local/share/event-messager/bin/overdue && sh ~/.local/share/event-messager/tests/dry-run.sh
+```
+
+然後把 webhook URL（必須是 `https://`）和 token 寫進 `~/.local/state/event-messager/.env`，再用 `python3 ~/.local/share/event-messager/notify.py config-check` 檢查。檢查只印 yes / no，不會印出密鑰。切勿 commit 這個 env 檔。
+
 ## 怎樣用
-
-### 安裝
-
-1. 把這個工具資料夾複製到任何地方，但不要放在同步資料夾（iCloud、Dropbox）內。用完整路徑呼叫 `bin/` 內的指令，不要建 symlink。
-2. `chmod +x bin/ring bin/dispatch bin/overdue`
-3. 可選設定：
-   ```sh
-   export STATUS_NOTIFY_HOME=/path/to/data   # 資料目錄，預設：~/.local/state/event-messager
-   export STATUS_NOTIFY_MACHINE=laptop       # 通知上顯示的機器短名
-   ```
-4. 建立資料目錄（`mkdir -p <資料目錄>`），把 `example.env` 複製成 `<資料目錄>/.env`，填上 webhook URL（必須是 `https://`）和 token，然後 `chmod 600`。切勿 commit。
-5. 檢查設定（只印 yes / no，不會印出密鑰）：`python3 notify.py config-check`
-6. 不連網測試：`sh tests/dry-run.sh`
 
 ### 1. 派工作之前
 
@@ -75,6 +88,8 @@ bin/overdue --notify --send   # 同時為每份逾期工作發一則 no-reply
 
 - 這是試用版，只在 macOS 測試過。現狀下不能在 Windows 執行。
 - env 檔載有真正可用的 token。請用一個只能發通知、而且可以隨時更換 token 的 webhook。
+
+- 可選：`STATUS_NOTIFY_HOME` 可改資料目錄（預設 `~/.local/state/event-messager`）。`STATUS_NOTIFY_MACHINE` 是通知上顯示的機器短名。
 
 ## 授權
 

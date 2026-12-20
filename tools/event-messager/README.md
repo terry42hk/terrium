@@ -14,20 +14,33 @@ You hand jobs to AI agents and walk away. Then you keep checking back: is it don
 - Dry run by default. A real send needs `--send` **and** an env file with your webhook URL and token.
 - The notice has four fields only: `job`, `status`, `time`, `machine`. No summaries, paths or names.
 
+## Install
+
+You only paste one message, then give your agent the webhook URL and token when it asks.
+
+```text
+Install Event Messager from https://github.com/terry42hk/terrium/tree/master/tools/event-messager
+
+Download only the tools/event-messager folder into ~/.local/share/event-messager. Do not put it in iCloud or Dropbox. Make bin/ring, bin/dispatch and bin/overdue executable if they are not.
+
+Create ~/.local/state/event-messager, copy example.env there as .env, and chmod 600 that file. Do not invent a webhook URL or token.
+
+Run: sh ~/.local/share/event-messager/tests/dry-run.sh
+
+Then ask me for my webhook URL and token. When I give them, write them into ~/.local/state/event-messager/.env, run python3 ~/.local/share/event-messager/notify.py config-check, and tell me only yes or no. Do not print the secrets. Do not send anything for real.
+```
+
+Works with any agent that can run shell commands, such as Claude Code, Codex or Antigravity. It is not an npm package; there is no `npx` install.
+
+### If you install it yourself
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse https://github.com/terry42hk/terrium.git && cd terrium && git sparse-checkout set tools/event-messager && mkdir -p ~/.local/share ~/.local/state/event-messager && rm -rf ~/.local/share/event-messager && cp -R tools/event-messager ~/.local/share/event-messager && cp ~/.local/share/event-messager/example.env ~/.local/state/event-messager/.env && chmod 600 ~/.local/state/event-messager/.env && chmod +x ~/.local/share/event-messager/bin/ring ~/.local/share/event-messager/bin/dispatch ~/.local/share/event-messager/bin/overdue && sh ~/.local/share/event-messager/tests/dry-run.sh
+```
+
+Then put your webhook URL (must be `https://`) and token in `~/.local/state/event-messager/.env`, and check it with `python3 ~/.local/share/event-messager/notify.py config-check`. The check prints yes or no, never the secrets. Never commit the env file.
+
 ## How to use it
-
-### Install
-
-1. Copy this folder anywhere outside a synced folder (iCloud, Dropbox). Call the wrappers by full path; do not symlink them.
-2. `chmod +x bin/ring bin/dispatch bin/overdue`
-3. Optional settings:
-   ```sh
-   export STATUS_NOTIFY_HOME=/path/to/data   # default: ~/.local/state/event-messager
-   export STATUS_NOTIFY_MACHINE=laptop       # short label shown in the notice
-   ```
-4. Create the data folder (`mkdir -p <data folder>`), copy `example.env` to `<data folder>/.env`, fill in your webhook URL (must be `https://`) and token, then `chmod 600` it. Never commit it.
-5. Check it (prints yes / no, never the secrets): `python3 notify.py config-check`
-6. Test with no network: `sh tests/dry-run.sh`
 
 ### 1. Before sending a job
 
@@ -73,6 +86,8 @@ Any HTTPS webhook that:
 
 - Trial version, tested on macOS only. It will not run on Windows as is.
 - The env file holds a live token. Use a webhook that can only post notices and that you can rotate.
+
+- Optional: `STATUS_NOTIFY_HOME` changes the data folder (default `~/.local/state/event-messager`). `STATUS_NOTIFY_MACHINE` is the short label shown in the notice.
 
 ## License
 
