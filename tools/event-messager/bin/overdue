@@ -1,0 +1,3 @@
+#!/bin/sh
+# Event Messager: dry run unless --send. See ../notify.py and ../README.md.
+exec /usr/bin/env python3 -I "$(dirname "$0")/../notify.py" overdue "$@"

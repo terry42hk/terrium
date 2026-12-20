@@ -1,74 +1,48 @@
 ---
 name: lookback
-description: "Use only when the user types /lookback, asks for a lookback or review of finished work, or says yes to the offer. When a substantial piece of work finishes, offer a short lookback in one line and wait. Compares what was planned with what happened and draws at most three lessons ('when X, do Y'). Does not save notes, and does not change skills, rules, or templates."
+description: "Use when a piece of work has finished (shipped, delivered, closed, failed, or ended much better or worse than expected) and it is worth learning from: compares what was planned with what happened and draws at most three lessons. After substantial work, offer it in one line. Triggers: 復盤, 檢討, 下次點做好啲, 'retro', 'post-mortem', 'what did we learn', 'look back on'. Not for: work still running, or saving an insight they already have (keep)."
 ---
 
-# Lookback
+# Lookback 復盤
 
-> Compare the plan with what happened, and keep at most three lessons.
+Compare the plan with what happened, find causes someone can act on, and keep at most three lessons.
 
-**Stage:** Learn back. **Before:** the finished work, with its brief and its result. **Next:** `knowledge-capture` for the user's own insight, `continuous-learning` for how the agent should work. Each only for a lesson the user picks.
+## Signals
 
-## When to use
+- The work is done, shipped, delivered, or abandoned.
+- The result surprised someone: it failed, ran over, or went much better than expected.
+- "What went wrong", "next time", "retro".
 
-- The user types `/lookback`, or asks to look back on finished work.
-- The work has ended. If it is still running, say so and wait.
+**When to offer:** after substantial work (a written brief, more than one session, or a surprise ending), offer it once in one line, after reporting the result. Do not offer after small tasks or while the work is still running.
 
-This skill finds lessons. It does not keep them. It is not a progress report, and not a search for someone to blame.
+## Light move
 
-## The one-line offer
+In 1-2 lines:
 
-You may offer this skill when all of these are true:
+- How it ended against the plan.
+- One lesson candidate, in the form "when X, do Y".
 
-- The work is finished: the task is done, or the deliverable is shipped.
-- The work was substantial: it had a written brief or plan, or it took more than one hand-off, or it ended in a surprise.
-- You have not already offered it for this work.
+## Full run
 
-Offer in one line after you report the result, for example: "That is finished. Want a short `/lookback`?" Then wait.
+1. **Gather the record.** Use the brief or plan, the result, the commits, and any `decide` or `stress-test` output. If there was no written plan, ask for one line on what was intended.
+2. **Planned vs happened.** Go through goal, done-when, time, and cost. Mark each one:
+   - met;
+   - partly met;
+   - missed;
+   - changed along the way.
+3. **Causes.** For each gap and each surprise, including good ones, ask why until you reach something someone could act on. For each cause:
+   - separate a bad decision from bad luck;
+   - mark it as fact or guess.
+4. **Stress-test check.** If a stress-test was run, say which predicted failures happened and which it missed.
+5. **Lessons.** Keep up to three lessons, each as "when X, do Y", with its evidence. Drop any lesson that would not change what happens next time. For each lesson, say where it belongs (see `keep`).
+6. **Keep doing.** Name one thing that worked and should continue.
 
-- Only a yes starts it. If they say no or do not answer, drop it for this work.
-- Do not begin in the same reply as the offer.
-- Do not offer after a small task.
+## Stop
 
-## Steps
+Return the lookback. Do not file notes or change rules, skills, or templates here. A lesson the person picks goes through `keep`.
 
-### 1. Start from the record
+## References
 
-Gather what was written: the brief or plan, the result, and any council summary or premortem page. Work from the record, not from memory. Keep facts, names, and numbers exactly, and mark each gap `TBC`. If there is no written plan, ask the user for one line on what was meant, and wait.
-
-### 2. Compare
-
-1. Set planned against happened, line by line: goal, done-when, time, cost. Mark each as met, partly met, missed, or changed along the way.
-2. For each gap and each surprise, including the good ones, ask why until you reach a cause someone could act on next time. Separate a bad decision from bad luck. A good decision can still end badly. Mark each cause as fact or guess.
-3. If a premortem was run, say which predicted failures happened and which were missed.
-
-### 3. Draw the lessons
-
-Draft at most three lessons, each as "when X, do Y", with the evidence it rests on. Test each one: would it change what happens next time? If not, drop it. If nothing passes, say no lesson is worth keeping.
-
-For each lesson, suggest where it belongs: how the user thinks or decides, how the agent works, or a fix to a named skill, template, or checklist.
-
-### 4. Write the lookback
-
-Reply in the user's language. Lead with one line on how the work ended against the plan. Then:
-
-- Planned against happened.
-- The causes, each marked fact or guess.
-- Up to three lessons, each with where it belongs.
-- One thing that worked and should be kept.
-
-Keep it short enough to read in one pass.
-
-## Done when
-
-The user has the lookback in chat. Then stop and wait.
-
-## Do not
-
-- Redo or continue the work.
-- Save a note, write memory, or change a skill, template, or checklist.
-- Treat a lesson the user has not picked as a decision.
-
-## Credit
-
-The comparison (what was planned, what happened, why, what to do next time) follows the after-action review used by the US Army.
+- The US Army After Action Review: what was planned, what happened, why, and what to keep or improve.
+- Judging the decision apart from the outcome follows Annie Duke, "Thinking in Bets".
+- The v1 `lookback`.

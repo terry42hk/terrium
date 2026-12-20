@@ -62,7 +62,7 @@ Skills with side effects must not be auto-triggered:
 | Can keep auto-invocation | Reason |
 |-------------------------|--------|
 | systematic-debugging | Useful when Claude hits a bug |
-| knowledge-capture | Should happen naturally |
+| keep | Should happen naturally |
 | translation | Easy for Claude to detect need |
 
 ## Description Quality Matters

@@ -86,14 +86,15 @@ Concepts explain *what*. Workflows show *how the work actually runs*.
 
 ### [Skills](skills/) -- authored and curated
 
-One authored skill ([translation](skills/translation/)), a pack of nine [thinking skills](skills/thinking/) in four stages (get clear, decide, do it, learn back), and a [curated list](skills/curated.md) of recommended community skills -- with honest commentary on each. The thinking skills go with the blog series [Thinking skills](https://terryc.dev/series/thinking-skills/).
+One authored skill ([translation](skills/translation/)), a pack of nine [thinking skills](skills/thinking/) in four stages (get clear, decide, do it, learn back; v2, December 2026), and a [curated list](skills/curated.md) of recommended community skills -- with honest commentary on each. The thinking skills go with the blog series [Thinking skills](https://terryc.dev/series/thinking-skills/).
 
 ### [Tools](tools/) -- standalone utilities
 
-Tools and extensions that complement Claude Code workflows -- content extraction, Chinese text processing, skill frameworks, and more. The [friend starter](tools/friend-starter.md) note is the presentation contract for an importable desk, not a setup pack.
+Tools and extensions that complement Claude Code workflows -- content extraction, Chinese text processing, skill frameworks, and more. [Event Messager](tools/event-messager/) is a small tool that lets an agent job ring a webhook when it finishes, gets stuck or fails. The [friend starter](tools/friend-starter.md) note is the presentation contract for an importable desk, not a setup pack.
 
 ## Changelog
 
+- **2026/12/20** -- Thinking skills updated to v2. Old names map to the new ones in the [pack README](skills/thinking/README.md). Added [Event Messager](tools/event-messager/), MIT.
 - **2026/11/28** -- Added the [thinking skills](skills/thinking/) pack: nine skills in four stages (get clear, decide, do it, learn back), written so they work in any agent that reads a `SKILL.md`. They go with the blog series [Thinking skills](https://terryc.dev/series/thinking-skills/). Sources are credited in the pack's README.
 - **2026/11/08** -- Added [Grok Bot beginner pains](workflows/04-grok-bot-beginner-pains.md). Beginner path is now **01–04**. Six pain groups from a Grok Bot starting point; most pains are chat-only-era, not Grok-exclusive. Gaps at 05–09 stay empty on purpose.
 - **2026/11/05** -- Numbered the notes under `workflows/`. The first digit is the level. **01–03** are the beginner path: talk, learn, and why a Markdown vault. **10–15** are the fleet, from the picture through Soft CoS, the board, the vault skeleton, and credits. **20** is the optional comparison. **30–38** are Claude Code practice. Gaps in the numbers are empty on purpose, so the next level does not look like a missing note. The index stays [workflows/README.md](workflows/README.md).

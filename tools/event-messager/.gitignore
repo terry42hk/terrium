@@ -1,0 +1,22 @@
+# Secrets: never commit the env file.
+.env
+.env.*
+*.env
+!example.env
+
+# Runtime data, if you point STATUS_NOTIFY_HOME inside this folder.
+data/
+results/
+pending/
+dispatch-log
+notified
+ring.log
+*.log
+.lock
+.sandbox
+*.tmp
+*.tmp-*
+
+__pycache__/
+*.pyc
+.DS_Store
